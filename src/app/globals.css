@@ -1,26 +1,53 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Colours from the home's own gate: arch blue, marigold, banana leaf, kumkum. */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink: #14213d;
+  --color-arch: #1d4e89;
+  --color-marigold: #f2a900;
+  --color-marigold-dark: #d99700;
+  --color-leaf: #2f6b3a;
+  --color-kumkum: #a32119;
+  --color-mist: #f1f5fa;
+  --font-sans: var(--font-latin), var(--font-kannada), system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html { scroll-behavior: smooth; }
+body { background: #fff; color: var(--color-ink); line-height: 1.65; }
+h1, h2, h3 { text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--color-marigold); outline-offset: 3px; }
+
+.arch {
+  border-radius: 50% 50% 1rem 1rem / 45% 45% 1rem 1rem;
+  border: 10px solid var(--color-marigold);
+  animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes rise {
+  from { opacity: 0; clip-path: inset(100% 0 0 0); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.lightbox {
+  margin: auto;
+  max-width: 96vw;
+  max-height: 94vh;
+  overflow: auto;
+  border: 0;
+  border-radius: 1rem;
+  padding: 1rem;
+  background: #fff;
+  opacity: 0;
+  scale: 0.97;
+  transition: opacity 0.2s, scale 0.2s, display 0.2s allow-discrete, overlay 0.2s allow-discrete;
+}
+.lightbox:popover-open { opacity: 1; scale: 1; }
+@starting-style { .lightbox:popover-open { opacity: 0; scale: 0.97; } }
+.lightbox::backdrop { background: rgb(10 18 36 / 0.85); }
+/* Wide collages keep a readable height and scroll sideways on phones. */
+.lightbox img { display: block; width: auto; height: auto; max-height: 80vh; min-height: min(60vw, 20rem); max-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .arch { animation: none; }
+  *, ::backdrop { transition-duration: 0s !important; }
 }

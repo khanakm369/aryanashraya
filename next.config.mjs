@@ -5,6 +5,10 @@ const nextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  images: { qualities: [75, 90] },
+  async redirects() {
+    return [{ source: "/", destination: "/en", permanent: false }];
+  },
   partialPrefetching: true,
   reactCompiler: true,
   turbopack: {

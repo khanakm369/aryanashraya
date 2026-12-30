@@ -1,0 +1,293 @@
+{
+ "meta": {
+  "title": "Aryana Ashraya | Children's shelter home and NGO in Bangalore",
+  "description": "A shelter near Devanahalli, Bengaluru, giving about 50 children a home, food and quality education."
+ },
+ "nav": {
+  "about": "About",
+  "work": "Our work",
+  "stories": "News",
+  "involved": "Get involved",
+  "contact": "Contact",
+  "donate": "Donate",
+  "menu": "Menu",
+  "skip": "Skip to content"
+ },
+ "hero": {
+  "eyebrow": "Devanahalli, Bengaluru",
+  "title": "Every child deserves a home and a chance to learn.",
+  "text": "Aryana Ashraya gives shelter, food and quality education to about 50 children who need them.",
+  "donate": "Donate",
+  "volunteer": "Volunteer with us"
+ },
+ "impact": [
+  {
+   "value": "About 50",
+   "label": "children supported"
+  },
+  {
+   "value": "2",
+   "label": "homes: one for boys, one for girls"
+  },
+  {
+   "value": "2–13",
+   "label": "years, the children's age group"
+  }
+ ],
+ "about": {
+  "title": "About us",
+  "text": "Navachethana Dharmartha Samsthegalu is a non-profit organisation that runs shelter homes for children without family support: Aryan Ashraya for boys and Vani Vidyashraya for girls. It has no political or business affiliation.",
+  "missionTitle": "Our mission",
+  "mission": "To give children in need a safe home, daily meals and an education that lets them stand on their own."
+ },
+ "work": {
+  "title": "Our work",
+  "items": [
+   {
+    "title": "Shelter and care",
+    "text": "A safe home and everyday care from trained caregivers."
+   },
+   {
+    "title": "Food and health",
+    "text": "Daily meals and hygiene needs, including for women and girls."
+   },
+   {
+    "title": "Education",
+    "text": "Quality schooling, mentoring and a place to build new skills."
+   },
+   {
+    "title": "Community",
+    "text": "Summer camps and learning activities open to nearby rural children, free of cost."
+   }
+  ]
+ },
+ "stories": {
+  "title": "News from the Ashraya",
+  "source": "From our March–April 2026 newsletter",
+  "items": [
+   {
+    "title": "Summer camp",
+    "text": "Children joined learning and play activities. Nearby rural children were invited free of cost."
+   },
+   {
+    "title": "Caregiver certification",
+    "text": "Our staff completed a caregiver training programme and received certificates."
+   },
+   {
+    "title": "Martyrs' Day",
+    "text": "The children paid tribute to Bhagat Singh, Sukhdev Thapar and other freedom fighters."
+   },
+   {
+    "title": "Holi",
+    "text": "The children celebrated the festival of colours together."
+   }
+  ]
+ },
+ "involved": {
+  "title": "Get involved",
+  "text": "Give money, meals or time. Choose what suits you.",
+  "email": "Email us",
+  "items": [
+   {
+    "title": "Donate monthly",
+    "text": "Recurring support that helps us plan ahead."
+   },
+   {
+    "title": "Donate once",
+    "text": "A one-time gift of any size."
+   },
+   {
+    "title": "Sponsor education",
+    "text": "Support a child's schooling."
+   },
+   {
+    "title": "Sponsor meals",
+    "text": "Mark a special occasion by donating meals."
+   },
+   {
+    "title": "Sponsor hygiene needs",
+    "text": "Help with women's hygiene supplies."
+   },
+   {
+    "title": "Volunteer or mentor",
+    "text": "Guide the children with your skills, or visit and bless us."
+   }
+  ]
+ },
+ "contact": {
+  "title": "Contact us",
+  "address": "Address",
+  "phone": "Phone",
+  "email": "Email",
+  "map": "Open in Maps"
+ },
+ "pages": {
+  "about": {
+   "title": "About our children's home",
+   "description": "The story, vision, mission and founders of Aryan Ashraya and Vani Vidyashraya, shelter homes in Devanahalli, Bangalore."
+  },
+  "work": {
+   "title": "Shelter, care and education",
+   "description": "How we care for children near Bangalore, and the gurukula school we are building for them and rural neighbours."
+  },
+  "gallery": {
+   "title": "Photo gallery",
+   "description": "Festivals, summer camps and daily life at our children's home in Devanahalli."
+  },
+  "news": {
+   "title": "News and newsletters",
+   "description": "Activities and monthly newsletters from Aryan Ashraya children's home."
+  },
+  "donate": {
+   "title": "Donate to children in Bangalore",
+   "description": "Donate by UPI or bank transfer. Sponsor a meal or a child's education. 80G receipts for donations."
+  },
+  "involved": {
+   "title": "Volunteer and get involved",
+   "description": "Volunteer, mentor or visit our children's shelter home near Devanahalli, Bangalore."
+  },
+  "transparency": {
+   "title": "Transparency: registrations and audit reports",
+   "description": "Trust, 12AB, 80G, CSR and NGO Darpan registrations with audited accounts since 2018-19."
+  },
+  "contact": {
+   "title": "Contact and visit",
+   "description": "Address, phone numbers and email of Aryan Ashraya, Devanahalli Taluk, Bangalore Rural."
+  }
+ },
+ "story": {
+  "title": "How it began",
+  "paras": [
+   "Aryan Ashraya was started by two yoga teachers, Smt. Manjula Jyothi and Shri Srinivas C, who knew at first hand the hardships that children without family support face.",
+   "For over seven years the shelter ran with very little outside help, on personal savings, ingenuity and hard work. Today a trust, Navachethana Dharmartha Samsthegalu, runs it with the support of people like you."
+  ]
+ },
+ "vision": {
+  "title": "Our vision",
+  "paras": [
+   "To be a modern, sustainable child-care facility near Bangalore.",
+   "To give deprived children hope by helping them stand on their own feet and become good citizens, with safety, shelter, care and education in a dignified and loving atmosphere."
+  ]
+ },
+ "missionFull": "To build the infrastructure, people and processes, with compassion, dedicated trained staff and discipline, so that children have a home they will cherish forever.",
+ "founders": {
+  "title": "Founders",
+  "items": [
+   {
+    "name": "Smt. Manjula Jyothi",
+    "role": "Head mother guardian",
+    "text": "MA, MBA (Law), MSW and Master of Hatha Yoga. A founder and the driving force behind the home."
+   },
+   {
+    "name": "Shri Srinivas C",
+    "role": "Head father guardian",
+    "text": "B.Com and practising yoga instructor, committed to giving the children love, care and stability."
+   }
+  ]
+ },
+ "gurukula": {
+  "title": "Our dream school: Jyothishree Gurukula",
+  "intro": "We care for children who attend formal schools, and the cost keeps rising. We are building our own school for them and for students from nearby rural communities.",
+  "points": [
+   "Affordable, quality education for rural students",
+   "Sports, culture, languages and life skills",
+   "Healthy habits through yoga and meditation",
+   "Moral education and pride in Indian culture and heritage",
+   "Practical learning through hands-on and field activities"
+  ],
+  "youth": "A skill development school is also planned: tailoring, computer courses, fashion design, information technology, desktop publishing and other vocational training for youth.",
+  "goal": "First phase, nursery to class 4: estimated cost ₹75 lakh.",
+  "plan": "Proposed school building",
+  "progress": "Construction progress"
+ },
+ "privileges": {
+  "title": "Donor privileges",
+  "items": [
+   {
+    "name": "Rajatha Daatha",
+    "amount": "₹1 lakh and above",
+    "text": "Certificate and prayer lunch on one day of your choice every year."
+   },
+   {
+    "name": "Swarna Daatha",
+    "amount": "₹2 lakh and above",
+    "text": "Certificate, prayer lunch on two days a year and a tuition scholarship for one child every year in your name."
+   },
+   {
+    "name": "Vajra Daatha",
+    "amount": "₹5 lakh and above",
+    "text": "Certificate and trophy, prayer lunch on four days a year, tuition scholarships for two children every year and a classroom named after you or a loved one."
+   }
+  ]
+ },
+ "donate": {
+  "intro": "Give by UPI or bank transfer. All donations receive an 80G receipt.",
+  "upi": "Pay with a UPI app",
+  "scan": "Scan to pay by UPI",
+  "bank": "Bank transfer",
+  "meals": [
+   {
+    "name": "One meal for the children",
+    "amount": "₹3,000"
+   },
+   {
+    "name": "A full day of meals",
+    "amount": "₹8,000"
+   }
+  ],
+  "mealsTitle": "Sponsor meals on your special day",
+  "receiptTitle": "Get your 80G receipt",
+  "receipt": "After paying, email us your name, address, PAN, amount, date and transaction reference. We send the receipt to that email.",
+  "receiptButton": "Email my details",
+  "safety": "Check that the payee is Navachethana Dharmartha Samsthegalu before you pay. We never ask for your OTP, PIN or card details.",
+  "foreign": "Donating from outside India? Foreign contributions are regulated by the FCRA. Please write to us before sending money.",
+  "faqTitle": "Common questions",
+  "faq": [
+   {
+    "q": "Is my donation tax deductible?",
+    "a": "The trust holds 80G approval. Deductions apply under the old tax regime, subject to the limits in the Income-tax law in force."
+   },
+   {
+    "q": "Can I donate groceries or clothes?",
+    "a": "Yes. Groceries, clothing and medical supplies are welcome. Call us first so we can tell you what is needed."
+   },
+   {
+    "q": "Can I visit?",
+    "a": "Yes. Please call ahead so that the visit does not disturb the children's school and rest."
+   }
+  ]
+ },
+ "form": {
+  "title": "Volunteer registration",
+  "intro": "Fill this in and your email app opens with the message ready. This website stores nothing.",
+  "name": "Your name",
+  "phone": "Phone",
+  "interest": "How would you like to help?",
+  "options": [
+   "Teaching or mentoring",
+   "Events",
+   "Day-to-day help",
+   "Other skills"
+  ],
+  "message": "Anything we should know",
+  "consent": "I am 18 or older and agree that the trust may use these details to contact me, as described in the privacy policy.",
+  "send": "Open email to send"
+ },
+ "labels": {
+  "newsletters": "Monthly newsletters",
+  "registrations": "Registrations",
+  "reports": "Audit reports and approvals",
+  "opens": "Opens in Google Drive",
+  "close": "Close",
+  "view": "View larger",
+  "allPhotos": "See all photos",
+  "allNews": "All newsletters",
+  "video": "Watch on YouTube",
+  "privacy": "Privacy policy",
+  "terms": "Terms of use",
+  "refund": "Donation refund policy",
+  "legalNote": "",
+  "notFound": "This page does not exist.",
+  "home": "Go to the home page"
+ }
+}
