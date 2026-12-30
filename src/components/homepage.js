@@ -1,16 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
-import { photo, primary, secondary, Section, wrap, Zoom } from "./ui";
+import { More, photo, primary, secondary, Section, wrap, Zoom } from "./ui";
 
 export default function Homepage({ lang, t }) {
   const to = (p) => `/${lang}/${p}`;
   return (
     <>
-      <section className={`${wrap} grid items-center gap-10 py-10 lg:grid-cols-[1.05fr_1fr] lg:py-16`}>
+      <section className={`${wrap} grid items-center gap-14 py-14 lg:grid-cols-[1.1fr_1fr] lg:py-24`}>
         <div>
-          <h1 className="text-4xl font-extrabold leading-tight text-ink sm:text-5xl lg:text-6xl">{t.hero.title}</h1>
-          <p className="mt-6 max-w-xl text-lg">{t.hero.text}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <h1 className="font-display text-4xl tracking-tight sm:text-5xl lg:text-6xl">{t.hero.title}</h1>
+          <p className="mt-6 max-w-lg text-lg text-muted">{t.hero.text}</p>
+          <div className="mt-10 flex flex-wrap gap-3">
             <Link href={to("donate")} className={primary}>{t.hero.donate}</Link>
             <Link href={to("get-involved")} className={secondary}>{t.hero.volunteer}</Link>
           </div>
@@ -22,24 +22,24 @@ export default function Homepage({ lang, t }) {
         </div>
       </section>
 
-      <dl className="bg-arch text-white">
-        <div className={`${wrap} grid gap-6 py-10 sm:grid-cols-3`}>
-          {t.impact.map((i) => (
-            <div key={i.label} className="flex flex-col-reverse">
-              <dt>{i.label}</dt>
-              <dd className="text-4xl font-extrabold text-marigold">{i.value}</dd>
-            </div>
-          ))}
-        </div>
-      </dl>
+      <ul className={`${wrap} grid divide-y divide-line border-y border-line sm:grid-cols-3 sm:divide-x sm:divide-y-0`}>
+        {t.impact.map((i, n) => (
+          <li key={i.label} className="py-8 sm:px-8 sm:first:pl-0">
+            <Link href={to(n === 1 ? "about" : "work")} className="group block">
+              <span className="block font-display text-4xl">{i.value}</span>
+              <span className="text-muted group-hover:text-ink">{i.label}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
 
       <Section title={t.about.title}>
         <div className="grid gap-10 md:grid-cols-2">
           <div>
             <p className="text-lg">{t.about.text}</p>
-            <h3 className="mt-6 text-xl font-bold">{t.about.missionTitle}</h3>
+            <h3 className="mt-8 font-display text-2xl">{t.about.missionTitle}</h3>
             <p>{t.about.mission}</p>
-            <Link href={to("about")} className={`${secondary} mt-6`}>{t.pages.about.title}</Link>
+            <More href={to("about")} className="mt-6">{t.pages.about.title}</More>
           </div>
           <Zoom name="sankranti-boys" alt="Boys of Aryan Ashraya greeting with folded hands" width={4683} height={3122} labels={t.labels} />
         </div>
@@ -48,39 +48,41 @@ export default function Homepage({ lang, t }) {
       <Section title={t.work.title} className="bg-mist">
         <div className="grid gap-10 md:grid-cols-2">
           <Zoom name="study" alt="Children reading together at the home" width={1599} height={898} labels={t.labels} />
-          <ul className="grid gap-6">
+          <ul className="divide-y divide-line border-y border-line">
             {t.work.items.map((i) => (
-              <li key={i.title} className="border-l-4 border-marigold pl-4">
-                <h3 className="text-xl font-bold">{i.title}</h3>
-                <p>{i.text}</p>
+              <li key={i.title}>
+                <Link href={to("work")} className="group block py-5">
+                  <h3 className="font-display text-xl group-hover:underline decoration-marigold underline-offset-4">{i.title}</h3>
+                  <p className="text-muted">{i.text}</p>
+                </Link>
               </li>
             ))}
           </ul>
         </div>
-        <Link href={to("work")} className={`${secondary} mt-8`}>{t.gurukula.title}</Link>
+        <More href={to("work")} className="mt-8">{t.gurukula.title}</More>
       </Section>
 
       <Section title={t.stories.title}>
         <ul className="grid gap-x-10 gap-y-6 sm:grid-cols-2">
           {t.stories.items.map((i) => (
-            <li key={i.title}><h3 className="text-xl font-bold">{i.title}</h3><p>{i.text}</p></li>
+            <li key={i.title} className="border-t border-line pt-5"><h3 className="font-display text-xl">{i.title}</h3><p className="text-muted">{i.text}</p></li>
           ))}
         </ul>
-        <p className="mt-6 text-sm">{t.stories.source}</p>
-        <div className="mt-6 flex flex-wrap gap-3">
-          <Link href={to("gallery")} className={secondary}>{t.labels.allPhotos}</Link>
-          <Link href={to("news")} className={secondary}>{t.labels.allNews}</Link>
+        <p className="mt-8 text-sm text-muted">{t.stories.source}</p>
+        <div className="mt-4 flex flex-wrap gap-8">
+          <More href={to("gallery")}>{t.labels.allPhotos}</More>
+          <More href={to("news")}>{t.labels.allNews}</More>
         </div>
       </Section>
 
-      <Section title={t.involved.title} className="bg-ink text-white [&_h2]:text-white">
+      <Section title={t.involved.title} className="bg-night text-white">
         <div className="grid items-center gap-10 md:grid-cols-2">
           <Zoom name="meals" alt="Children sitting down to a festive meal served on banana leaves" width={1599} height={898} labels={t.labels} />
           <div>
             <p className="text-lg">{t.involved.text}</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href={to("donate")} className={primary}>{t.hero.donate}</Link>
-              <Link href={to("get-involved")} className={`${secondary} !border-white !text-white hover:!bg-white hover:!text-ink`}>{t.hero.volunteer}</Link>
+              <Link href={to("get-involved")} className={`${secondary} !border-white/40 !text-white hover:!border-white`}>{t.hero.volunteer}</Link>
             </div>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/site";
 import { wrap } from "./ui";
 
@@ -35,12 +36,29 @@ const docs = {
   ],
 };
 
+// Turns addresses, numbers and named documents in the text into links.
+const targets = [
+  [site.email, `mailto:${site.email}`],
+  [site.phones[0], `tel:${site.phones[0].replaceAll(" ", "")}`],
+  ["Digital Personal Data Protection Act, 2023", "https://www.meity.gov.in/data-protection-framework"],
+  ["donation refund policy", "/en/refund"],
+];
+const pattern = new RegExp(`(${targets.map(([w]) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`);
+
+function linked(text) {
+  return text.split(pattern).map((part, i) => {
+    const href = targets.find(([w]) => w === part)?.[1];
+    if (!href) return part;
+    return href.startsWith("/") ? <Link key={i} className="link" href={href}>{part}</Link> : <a key={i} className="link" href={href}>{part}</a>;
+  });
+}
+
 export default function Legal({ slug }) {
   return (
     <article className={`${wrap} max-w-3xl py-12`} lang="en">
-      <p className="mb-8 rounded-xl bg-mist p-4 text-sm">Draft for legal review. Last updated {updated}.</p>
+      <p className="mb-8 rounded-lg bg-mist p-4 text-sm">Draft for legal review. Last updated {updated}.</p>
       {docs[slug].map(([h, p]) => (
-        <section key={h} className="mb-6"><h2 className="mb-1 text-xl font-bold text-arch">{h}</h2><p>{p}</p></section>
+        <section key={h} className="mb-6"><h2 className="mb-2 font-display text-xl">{h}</h2><p>{linked(p)}</p></section>
       ))}
     </article>
   );

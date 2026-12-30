@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import Legal from "@/components/legal";
 import { wrap } from "@/components/ui";
@@ -23,18 +24,43 @@ export async function generateMetadata({ params }) {
   return pageMeta(lang, `/${slug}`, `${title} | ${t.meta.title.split("|")[0].trim()}`, description);
 }
 
+const order = ["about", "work", "gallery", "news", "donate", "get-involved", "transparency", "contact"];
+
+// Two onward links, so no page is a dead end.
+function Onward({ lang, slug, t }) {
+  const at = order.indexOf(slug);
+  return (
+    <nav aria-label={t.labels.next} className="border-t border-line">
+      <div className={`${wrap} grid gap-6 py-12 sm:grid-cols-2`}>
+        {[1, 2].map((n) => order[(at + n) % order.length]).map((s) => (
+          <Link key={s} href={`/${lang}/${s}`} className="group rounded-lg border border-line p-6 transition-colors hover:border-ink">
+            <span className="text-sm text-muted">{t.labels.next}</span>
+            <span className="mt-1 block font-display text-2xl group-hover:underline decoration-marigold underline-offset-4">{t.pages[dictKey(s)].title}</span>
+          </Link>
+        ))}
+      </div>
+    </nav>
+  );
+}
+
 export default async function Page({ params }) {
-  const { slug, t, legal, title, description } = await load(params);
+  const { lang, slug, t, legal, title, description } = await load(params);
   const View = views[slug];
   return (
     <>
-      <header className="bg-arch py-10 text-white sm:py-14">
-        <div className={wrap}>
-          <h1 className="text-3xl font-extrabold sm:text-5xl">{title}</h1>
-          <p className="mt-3 max-w-2xl">{legal && t.labels.legalNote ? t.labels.legalNote : description}</p>
+      <header className="border-b border-line bg-mist">
+        <div className={`${wrap} py-12 sm:py-16`}>
+          <nav aria-label="Breadcrumb" className="mb-6 text-sm text-muted">
+            <Link href={`/${lang}`} className="link inline-block py-1">{t.labels.crumb}</Link>
+            <span aria-hidden className="px-2">/</span>
+            <span aria-current="page">{title}</span>
+          </nav>
+          <h1 className="max-w-3xl font-display text-4xl tracking-tight sm:text-5xl">{title}</h1>
+          <p className="mt-4 max-w-2xl text-lg text-muted">{legal && t.labels.legalNote ? t.labels.legalNote : description}</p>
         </div>
       </header>
-      {legal ? <Legal slug={slug} /> : <View t={t} />}
+      {legal ? <Legal slug={slug} /> : <View t={t} lang={lang} />}
+      {!legal && <Onward lang={lang} slug={slug} t={t} />}
     </>
   );
 }

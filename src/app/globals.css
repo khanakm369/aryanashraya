@@ -1,31 +1,37 @@
 @import "tailwindcss";
 
-/* Colours from the home's own gate: arch blue, marigold, banana leaf, kumkum. */
+/* One ink ramp and one accent. Marigold is kept for giving. */
 @theme inline {
-  --color-ink: #14213d;
-  --color-arch: #1d4e89;
+  --color-ink: #16213a;
+  --color-muted: #525c72;
+  --color-line: #16213a1f;
+  --color-mist: #f4f5f7;
+  --color-night: #101a30;
   --color-marigold: #f2a900;
-  --color-marigold-dark: #d99700;
-  --color-leaf: #2f6b3a;
-  --color-kumkum: #a32119;
-  --color-mist: #f1f5fa;
+  --color-marigold-dark: #dc9a00;
   --font-sans: var(--font-latin), var(--font-kannada), system-ui, sans-serif;
+  --font-display: var(--font-serif), Georgia, serif;
 }
 
 html { scroll-behavior: smooth; }
-body { background: #fff; color: var(--color-ink); line-height: 1.65; }
-h1, h2, h3 { text-wrap: balance; }
+body { background: #fff; color: var(--color-ink); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.2; }
+p { text-wrap: pretty; }
 :focus-visible { outline: 3px solid var(--color-marigold); outline-offset: 3px; }
+::selection { background: #f2a90055; }
 
+/* Text links: a quiet underline that firms up on hover. */
+.link { text-decoration: underline; text-decoration-color: var(--color-marigold); text-decoration-thickness: 1px; text-underline-offset: 0.25em; transition: text-decoration-thickness 0.15s; }
+.link:hover { text-decoration-thickness: 3px; }
+
+/* The signature: the gate arch of the girls' home, with a fine marigold keyline. */
 .arch {
-  border-radius: 50% 50% 1rem 1rem / 45% 45% 1rem 1rem;
-  border: 10px solid var(--color-marigold);
+  border-radius: 50% 50% 0.5rem 0.5rem / 42% 42% 0.5rem 0.5rem;
+  outline: 1px solid var(--color-marigold);
+  outline-offset: 0.75rem;
   animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
-@keyframes rise {
-  from { opacity: 0; clip-path: inset(100% 0 0 0); }
-  to { opacity: 1; clip-path: inset(0 0 0 0); }
-}
+@keyframes rise { from { opacity: 0; transform: translateY(1.5rem); } to { opacity: 1; transform: none; } }
 
 .lightbox {
   margin: auto;
@@ -33,16 +39,15 @@ h1, h2, h3 { text-wrap: balance; }
   max-height: 94vh;
   overflow: auto;
   border: 0;
-  border-radius: 1rem;
+  border-radius: 0.75rem;
   padding: 1rem;
   background: #fff;
   opacity: 0;
-  scale: 0.97;
-  transition: opacity 0.2s, scale 0.2s, display 0.2s allow-discrete, overlay 0.2s allow-discrete;
+  transition: opacity 0.2s, display 0.2s allow-discrete, overlay 0.2s allow-discrete;
 }
-.lightbox:popover-open { opacity: 1; scale: 1; }
-@starting-style { .lightbox:popover-open { opacity: 0; scale: 0.97; } }
-.lightbox::backdrop { background: rgb(10 18 36 / 0.85); }
+.lightbox:popover-open { opacity: 1; }
+@starting-style { .lightbox:popover-open { opacity: 0; } }
+.lightbox::backdrop { background: rgb(10 18 36 / 0.88); }
 /* Wide collages keep a readable height and scroll sideways on phones. */
 .lightbox img { display: block; width: auto; height: auto; max-height: 80vh; min-height: min(60vw, 20rem); max-width: none; }
 

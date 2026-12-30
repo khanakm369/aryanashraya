@@ -288,6 +288,15 @@
   "refund": "Donation refund policy",
   "legalNote": "",
   "notFound": "This page does not exist.",
-  "home": "Go to the home page"
+  "home": "Go to the home page",
+  "explore": "Explore",
+  "support": "Support",
+  "official": "Official portals",
+  "crumb": "Home",
+  "next": "Continue reading",
+  "read": "Read more",
+  "gallery": "Gallery",
+  "transparency": "Transparency",
+  "verify": "Check these on the official portals"
  }
 }
